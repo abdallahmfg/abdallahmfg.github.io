@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ejercicio 21 - Fundamentos JavaScript</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <main class="contenedor">
+
+        <h1>Ejercicio 21</h1>
+
+        <section class="enunciado">
+            <h2>Enunciado</h2>
+
+            <p>
+                Escribe una función que reciba un array de números
+                y un valor.
+            </p>
+
+            <p>
+                La función debe devolver un nuevo array con los números
+                que sean mayores que el valor indicado.
+            </p>
+
+            <p>
+                Usa el método filter().
+            </p>
+        </section>
+
+        <section class="controles">
+            <h2>Introduce los datos</h2>
+
+            <label for="numeros">Números:</label>
+            <input
+                type="text"
+                id="numeros"
+                placeholder="Ejemplo: 5, 12, 3, 20, 8"
+            >
+
+            <label for="valor">Valor mínimo:</label>
+            <input
+                type="number"
+                id="valor"
+                placeholder="Ejemplo: 10"
+            >
+
+            <button id="filtrar">Filtrar números</button>
+        </section>
+
+        <section class="resultado">
+            <h2>Resultado</h2>
+
+            <p id="resultado">
+                Introduce los números y el valor.
+            </p>
+        </section>
+
+    </main>
+
+    <script src="script.js"></script>
+
+</body>
+</html>

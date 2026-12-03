@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ejercicio 2 - Fundamentos JavaScript</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <main class="contenedor">
+
+        <h1>Ejercicio 2</h1>
+
+        <section class="enunciado">
+            <h2>Enunciado</h2>
+
+            <p>
+                Declara un array de 100 números y rellénalo con valores al azar.
+            </p>
+
+            <p>
+                Muestra el contenido mediante console.table() y realiza un
+                filtrado de datos mostrando los valores que estén dentro
+                de un determinado rango.
+            </p>
+        </section>
+
+        <section class="controles">
+            <h2>Filtrar valores</h2>
+
+            <label for="minimo">Valor mínimo:</label>
+            <input type="number" id="minimo" value="20">
+
+            <label for="maximo">Valor máximo:</label>
+            <input type="number" id="maximo" value="50">
+
+            <button id="filtrar">Filtrar</button>
+        </section>
+
+        <section class="resultado">
+            <h2>Resultado</h2>
+            <p id="resultado">Pulsa el botón para filtrar los números.</p>
+        </section>
+
+    </main>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
