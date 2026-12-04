@@ -1,0 +1,29 @@
+/* Incluye el borde y el relleno en el ancho y el alto de cada elemento. */
+* {
+    box-sizing: border-box;
+}
+
+.container {
+    /* Centra el contenedor y deja 50 px de margen arriba y abajo. */
+    margin: 50px auto;
+    padding: 2rem;
+    width: 60%;
+}
+
+/* Aplica el mismo tamaño y espaciado a las cajas de ambas demostraciones. */
+#bubbling div, #capturing div {
+    border-radius: 1rem;
+    margin: 20px auto;
+    padding: 2rem;
+    width: 80%;
+}
+
+/* Las cajas de bubbling llevan un borde azul. */
+#bubbling div {
+    border: 5px solid rgb(26, 64, 190);
+}
+
+/* Las cajas de capturing llevan un borde rojo. */
+#capturing div {
+    border: 5px solid rgb(236, 14, 69);
+}

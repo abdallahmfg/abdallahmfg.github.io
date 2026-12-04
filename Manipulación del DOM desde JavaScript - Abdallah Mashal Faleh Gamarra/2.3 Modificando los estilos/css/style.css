@@ -1,0 +1,41 @@
+/* Incluye el borde y el relleno en el ancho y el alto de cada elemento. */
+* {
+    box-sizing: border-box;
+}
+
+.container {
+    /* Dibuja un borde negro con esquinas redondeadas. */
+    border: 1px solid black;
+    border-radius: 1rem;
+
+    /* Centra el contenedor y deja 50 px por arriba y por abajo. */
+    margin: 50px auto;
+    padding: 1rem;
+    width: 70%;
+}
+
+.gallery {
+    /* Coloca las imágenes en filas y permite que salten a la siguiente. */
+    display: flex;
+    flex-wrap: wrap;
+
+    /* Centra las imágenes dentro de cada fila. */
+    justify-content: center;
+    padding: 1rem;
+}
+
+.gallery img {
+    /* Deja espacio alrededor de cada imagen y le asigna un ancho del 15 %. */
+    margin: 1rem 1rem;
+    width: 15%;
+}
+
+/* Clase que añade un borde negro de 5 px. */
+.border {
+    border: 5px solid black;
+}
+
+/* Clase que fija la altura de la imagen en 200 px. */
+.otraAltura {
+    height: 200px;
+}

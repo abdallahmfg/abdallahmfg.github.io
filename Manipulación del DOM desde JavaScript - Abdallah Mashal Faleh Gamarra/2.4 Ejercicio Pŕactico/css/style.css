@@ -1,0 +1,29 @@
+/* Incluye el borde y el relleno en el ancho y el alto de cada elemento. */
+* {
+    box-sizing: border-box;
+}
+
+.container {
+    /* Enmarca la galería con un borde negro y esquinas redondeadas. */
+    border: 1px solid black;
+    border-radius: 1rem;
+
+    /* Centra el contenedor y deja 50 px por arriba y por abajo. */
+    margin: 50px auto;
+    padding: 1rem;
+    width: 70%;
+}
+
+.gallery {
+    /* Distribuye las imágenes en filas y crea otra fila si no caben. */
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    padding: 1rem;
+}
+
+.gallery img {
+    /* Separa las imágenes y da a cada una un ancho del 15 % de la galería. */
+    margin: 1rem 1rem;
+    width: 15%;
+}

@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Document</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <!-- JavaScript añadirá la tabla dentro de este contenedor. -->
+    <div class="container">
+        <div class="controles">
+            <p>
+                <!-- El script lee primero las filas y después las columnas. -->
+                <label for="filas">Filas</label>
+                <input type="number">
+                <label for="filas">Columnas</label>
+                <input type="number">
+            </p>
+            <p>
+                <!-- El ID permite registrar el manejador del clic desde JavaScript. -->
+                <button id="build">Construir Tabla</button>
+            </p>
+        </div>
+    </div>
+
+    <!-- Carga el script después de que existan los campos y el botón. -->
+    <script src="js/script.js"></script>
+</body>
+</html>

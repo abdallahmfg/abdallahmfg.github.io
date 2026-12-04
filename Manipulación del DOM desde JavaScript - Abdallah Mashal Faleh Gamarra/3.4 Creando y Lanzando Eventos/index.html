@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>3.5 Creando y lanzando eventos</title>
+
+    <!-- Carga los estilos del contenedor y los botones. -->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <!-- Este contenedor recibe el evento personalizado colorChange. -->
+    <div class="container">
+        <h3>Botón con Handler de evento click que simularemos</h3>
+        <p>
+            <!-- Su manejador escucha el evento dblclick. -->
+            <button id="normal">HANDLER PROPIO</button>
+        </p>
+
+        <h3>Botón con Handler que simular el lanzamiento de evento click en el otor botón</h3>
+        <p>
+            <!-- Un clic aquí simula el doble clic y lanza colorChange. -->
+            <button id="simular">SIMULAR CLICK EN EL OTRO BOTÓN Y LANZA EVENTO SINTÉTICO</button>
+        </p>
+    </div>
+
+    <!-- El script se carga cuando los botones y el contenedor ya existen. -->
+    <script src="js/script.js"></script>
+</body>
+</html>

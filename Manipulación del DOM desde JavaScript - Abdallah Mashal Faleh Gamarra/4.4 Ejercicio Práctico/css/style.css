@@ -1,0 +1,31 @@
+/* Incluye el borde y el relleno en el ancho y el alto de cada elemento. */
+* {
+    box-sizing: border-box;
+}
+
+.container {
+    /* Centra el contenedor y enmarca la tabla. */
+    border: 1px solid black;
+    border-radius: 1rem;
+    margin: 50px auto;
+    padding: 1rem;
+    width: 70%;
+}
+
+table {
+    /* Une los bordes de las celdas contiguas y centra la tabla. */
+    border-collapse: collapse;
+    margin: 50px auto;
+    width: 70%;
+}
+
+/* La cabecera conserva su fondo verde durante el ejercicio. */
+thead {
+    background-color: rgb(49, 139, 49);
+}
+
+/* Cada celda tiene un borde negro y una altura inicial de 50 px. */
+td, th {
+    border: 1px solid black;
+    height: 50px;
+}

@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <!-- UTF-8 permite mostrar correctamente caracteres como la ó de «Opción». -->
+    <meta charset="UTF-8">
+
+    <!-- Indicaba a Internet Explorer que usara su modo más reciente. -->
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+
+    <!-- Ajusta el ancho de la página al de la pantalla del dispositivo. -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- Título que aparece en la pestaña del navegador. -->
+    <title>2.1 Seleccionando Elemento</title>
+
+    <!-- Carga la hoja de estilos desde la carpeta css. -->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <!-- Contenedor de la lista de opciones. -->
+    <div class="container">
+        <ul>
+            <li><a href="#">Opción 1</a></li>
+            <li><a href="#">Opción 2</a></li>
+
+            <!-- Este ID permite seleccionar solo el tercer <li> desde JavaScript. -->
+            <li id="special"><a href="">Opción 3</a></li>
+
+            <li><a href="#">Opción 4</a></li>
+        </ul>
+    </div>
+
+    <!-- El script se carga después de la lista, cuando sus elementos ya existen. -->
+    <script src="js/script.js"></script>
+</body>
+</html>

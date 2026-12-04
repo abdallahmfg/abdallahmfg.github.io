@@ -1,0 +1,29 @@
+/* Incluye el borde y el relleno en el ancho y el alto de cada elemento. */
+* {
+    box-sizing: border-box;
+}
+
+.container {
+    /* Centra el contenedor que reúne los controles y la tabla. */
+    border: 1px solid black;
+    border-radius: 1rem;
+    margin: 50px auto;
+    padding: 1rem;
+    width: 60%;
+}
+
+/* Centra los campos numéricos y el botón. */
+.controles {
+    text-align: center;
+}
+
+table {
+    /* Une los bordes contiguos y centra la tabla dentro del contenedor. */
+    border-collapse: collapse;
+    margin: 50px auto;
+    width: 50%;
+}
+
+tr, td {
+    border: 1px solid black;
+}

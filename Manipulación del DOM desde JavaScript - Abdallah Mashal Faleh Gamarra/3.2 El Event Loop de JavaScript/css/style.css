@@ -1,0 +1,20 @@
+/* Incluye el borde y el relleno en el ancho y el alto de cada elemento. */
+* {
+    box-sizing: border-box;
+}
+
+.container {
+    /* Enmarca el botón y centra el contenedor en la página. */
+    border: 1px solid black;
+    border-radius: 1rem;
+    margin: 50px auto;
+    padding: 2rem;
+    width: 60%;
+}
+
+button {
+    /* Aplica un degradado de gris a morado y redondea las esquinas. */
+    background: linear-gradient(rgb(122, 122, 122), rgb(195, 92, 209));
+    border-radius: 0.5rem;
+    padding: 0.5rem;
+}

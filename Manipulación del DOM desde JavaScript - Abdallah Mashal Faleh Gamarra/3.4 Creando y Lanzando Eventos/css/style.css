@@ -1,0 +1,18 @@
+/* Incluye el borde y el relleno en el ancho y el alto de cada elemento. */
+* {
+    box-sizing: border-box;
+}
+
+.container {
+    /* Centra el contenedor y enmarca los dos botones de la práctica. */
+    border: 1px solid black;
+    border-radius: 1rem;
+    margin: 50px auto;
+    padding: 2rem;
+    width: 60%;
+}
+
+/* Deja espacio entre el texto y los bordes de cada botón. */
+button {
+    padding: 1rem;
+}

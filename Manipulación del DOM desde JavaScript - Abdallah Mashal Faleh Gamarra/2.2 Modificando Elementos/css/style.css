@@ -1,0 +1,17 @@
+/* Incluye el borde y el relleno en el ancho y el alto de cada elemento. */
+* {
+    box-sizing: border-box;
+}
+
+.container {
+    /* Dibuja un borde negro con esquinas redondeadas. */
+    border: 1px solid black;
+    border-radius: 1rem;
+
+    /* Deja 50 px arriba y abajo y centra el contenedor horizontalmente. */
+    margin: 50px auto;
+
+    /* Separa el contenido del borde y limita el ancho al 60 % del espacio disponible. */
+    padding: 2rem;
+    width: 60%;
+}

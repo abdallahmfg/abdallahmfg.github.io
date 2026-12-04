@@ -1,0 +1,18 @@
+/* Incluye el borde y el relleno en el ancho y el alto de cada elemento. */
+* {
+    box-sizing: border-box;
+}
+
+.container {
+    /* Centra el contenedor y enmarca la lista. */
+    border: 1px solid black;
+    border-radius: 1rem;
+    margin: 50px auto;
+    padding: 2rem;
+    width: 70%;
+}
+
+/* Quita el subrayado de los enlaces. */
+a {
+    text-decoration: none;
+}

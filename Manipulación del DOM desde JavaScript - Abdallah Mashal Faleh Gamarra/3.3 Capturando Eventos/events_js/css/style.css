@@ -1,0 +1,36 @@
+/* Incluye el borde y el relleno en el ancho y el alto de cada elemento. */
+* {
+    box-sizing: border-box;
+}
+
+.container {
+    /* Centra el contenedor y enmarca los tres ejemplos de clic. */
+    border: 1px solid black;
+    border-radius: 1rem;
+    margin: 50px auto;
+    padding: 2rem;
+    width: 60%;
+}
+
+/* Aplica estos estilos solo a los párrafos que son hijos directos del contenedor. */
+.container > p {
+    border: 1px solid black;
+    border-radius: 1rem;
+    margin: 10px auto;
+    padding: 1rem;
+    width: 80; /* El navegador ignora este valor porque le falta una unidad. */
+}
+
+/* Los colores de estos dos párrafos cambian desde JavaScript al hacer clic. */
+p#example {
+
+}
+
+p#listener {
+
+}
+
+/* Saca el panel de coordenadas del flujo normal de la página. */
+#position {
+    position: absolute;
+}

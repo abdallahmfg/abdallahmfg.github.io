@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <!-- UTF-8 permite mostrar correctamente las tildes. -->
+    <meta charset="UTF-8">
+
+    <!-- Indicaba a Internet Explorer que usara su modo más reciente. -->
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+
+    <!-- Ajusta la página al ancho de la pantalla del dispositivo. -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>3.3 Capturing vs Bubbling</title>
+
+    <!-- Carga los estilos que distinguen las cajas por color. -->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <div class="container">
+        <h3>Captura de eventos: Estrategia Bubbling</h3>
+
+        <!-- C está dentro de B y B dentro de A para mostrar cómo sube el evento. -->
+        <div id="bubbling">
+            <div id="A">
+                A
+                <div id="B">
+                    B
+                    <div id="C">
+                        C
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <h3>Captura de eventos: Estrategia Capturing</h3>
+
+        <!-- D contiene a E y E contiene a F para mostrar cómo baja el evento. -->
+        <div id="capturing">
+            <div id="D">
+                D
+                <div id="E">
+                    E
+                    <div id="F">
+                        F
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Registra los manejadores cuando las cajas ya están en el DOM. -->
+    <script src="js/script.js"></script>
+</body>
+</html>

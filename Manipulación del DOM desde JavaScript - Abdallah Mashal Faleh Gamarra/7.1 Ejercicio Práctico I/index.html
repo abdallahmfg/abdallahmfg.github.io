@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Document</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+    <div class="container">
+        <div class="board">
+            <!-- El campo recoge el título de la tarea que se quiere añadir. -->
+            <div class="add">
+                <input type="text"><a href="#" class="btn">Add Task</a>
+            </div>
+
+            <!-- Columna de tareas pendientes. Aquí aparecen las tarjetas nuevas. -->
+            <div class="todo">
+                <h4>TO DO</h4>
+                <div class="tasks">
+                    <!-- Cada tarjeta inicial contiene un título y una X para eliminarla. -->
+                    <div class="task">
+                        <p>Tarea I</p>
+                        <p class="close">X</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Columna de tareas en curso. -->
+            <div class="inprocess">
+                <h4>IN PROCESS</h4>
+                <div class="tasks">
+                    <div class="task">
+                        <p>Tarea II</p>
+                        <p class="close">X</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Columna de tareas terminadas. -->
+            <div class="done">
+                <h4>DONE</h4>
+                <div id="dst" class="tasks">
+                    <div class="task">
+                        <p>Tarea III</p>
+                        <p class="close">X</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Carga el script después del tablero para que pueda registrar los eventos. -->
+    <script src="js/script.js"></script>
+</body>
+
+</html>

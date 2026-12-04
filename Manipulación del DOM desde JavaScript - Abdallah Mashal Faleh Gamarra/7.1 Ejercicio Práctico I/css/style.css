@@ -1,0 +1,95 @@
+/* Incluye el borde y el relleno en el ancho y el alto de cada elemento. */
+* {
+    box-sizing: border-box;
+}
+
+.container {
+    /* Fondo gris degradado del tablero. */
+    background: linear-gradient(0deg, rgba(180, 178, 178, 1) 0%, rgba(247, 245, 245, 1) 100%);
+    height: 2000px;
+    padding: 2rem;
+}
+
+.board {
+    /* Distribuye los controles y las tres columnas con Flexbox. */
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    margin: 50px auto;
+    width: 80%;
+}
+
+/* Las tres columnas comparten tamaño, borde y espaciado. */
+.board .todo, .board .inprocess, .board .done {
+    border: 1px solid rgb(114, 114, 114);
+    border-radius: 0.5rem;
+    padding: 1rem;
+    margin-top: 2rem;
+    width: 30%;
+}
+
+/* Mantiene una zona donde soltar tarjetas incluso si la columna está vacía. */
+.tasks {
+    min-height: 300px;
+}
+
+.task {
+    /* Coloca el título y la X en extremos opuestos de la tarjeta. */
+    border: 0;
+    border-radius: 1rem;
+    color: white;
+    display: flex;
+    font-weight: bold;
+    justify-content: space-between;
+    margin: .5rem 0;
+    padding: 0.2rem 1rem;
+}
+
+/* El color de cada tarjeta depende de la columna en la que esté. */
+.todo .task {
+    background: linear-gradient(356deg, rgba(218, 101, 101, 1) 0%, rgba(208, 151, 151, 1) 100%);
+}
+
+.inprocess .task {
+    background: linear-gradient(356deg, rgba(43, 76, 214, 1) 0%, rgba(120, 150, 221, 1) 100%);
+}
+
+.done .task {
+    background: linear-gradient(356deg, rgba(35, 135, 61, 1) 0%, rgba(70, 200, 119, 1) 100%);
+}
+
+/* Reserva una fila completa para el campo de texto y el enlace Add Task. */
+.add {
+    width: 100%;
+}
+
+/* Da al enlace Add Task la apariencia de un botón. */
+.btn {
+    background-color: #2dabf9;
+    border-radius: 28px;
+    cursor: pointer;
+    color: #ffffff;
+    display: inline-block;
+    font-family: Arial;
+    font-size: 17px;
+    margin-left: 1rem;
+    padding: 0.5rem;
+    text-decoration: none;
+    text-shadow: 0px 1px 0px #263666;
+}
+
+/* Cambia el fondo al pasar el ratón y baja el botón 1 px al pulsarlo. */
+.btn:hover {
+    background-color: #0688fa;
+}
+
+.btn:active {
+    position: relative;
+    top: 1px;
+}
+
+/* Estilo de zona de suelta. El HTML de este ejemplo no usa esta clase. */
+.dropzone {
+    border: 1px solid black;
+    height: 1000px;
+}

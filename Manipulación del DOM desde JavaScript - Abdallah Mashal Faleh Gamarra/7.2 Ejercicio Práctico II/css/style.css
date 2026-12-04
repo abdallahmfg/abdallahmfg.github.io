@@ -1,0 +1,82 @@
+/* Incluye el borde y el relleno en el ancho y el alto de cada elemento. */
+* {
+    box-sizing: border-box;
+}
+
+.container {
+    /* Coloca la tabla y la gráfica una al lado de la otra. */
+    display: flex;
+    margin: 100px auto;
+    width: 80%;
+}
+
+table {
+    /* Une los bordes de las celdas y ocupa todo el ancho de su columna. */
+    border-collapse: collapse;
+    width: 100%;
+}
+
+table,
+td,
+th {
+    border: 1px solid black;
+}
+
+/* Distingue la cabecera de la tabla con un fondo oscuro y texto blanco. */
+th {
+    background-color: rgba(77, 77, 77, 0.767);
+    color: white;
+}
+
+/* La tabla y la gráfica ocupan cada una la mitad del contenedor. */
+.data,
+.graphics {
+    height: 400px;
+    width: 50%;
+}
+
+.data {
+    padding: 2rem;
+}
+
+.graphics {
+    /* Alinea todos los grupos de barras por la parte inferior. */
+    display: flex;
+    align-items: flex-end;
+}
+
+/* Las barras parten de 15 px de alto. JavaScript actualiza su altura. */
+.graphics > div > div {
+    height: 15px;
+    width: 20%;
+}
+
+/* Cada ciudad ocupa una cuarta parte de la gráfica. */
+.graphics > div {
+    align-items: flex-end;
+    display: flex;
+    justify-content: space-evenly;
+    flex-wrap: wrap;
+    width: 25%;
+}
+
+/* La etiqueta ocupa todo el ancho del grupo y queda debajo de las barras. */
+.graphics .names {
+    border-top: 1px solid black;
+    padding-top: 10px;
+    text-align: center;
+    width: 100%;
+}
+
+/* Cada año tiene un color fijo en todos los grupos. */
+.year-2008 {
+    background-color: blue;
+}
+
+.year-2009 {
+    background-color: red;
+}
+
+.year-2010 {
+    background-color: green;
+}

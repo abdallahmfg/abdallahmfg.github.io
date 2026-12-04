@@ -1,0 +1,46 @@
+/* Incluye el borde y el relleno en el ancho y el alto de cada elemento. */
+* {
+    box-sizing: border-box;
+}
+
+.container {
+    /* Centra el contenedor y enmarca los botones y la tabla. */
+    border: 1px solid black;
+    border-radius: 1rem;
+    margin: 50px auto;
+    padding: 2rem;
+    width: 70%;
+}
+
+.buttons {
+    /* Centra los botones y deja espacio alrededor del grupo. */
+    padding: 1rem;
+    text-align: center;
+}
+
+/* La tabla y el grupo de botones ocupan la mitad del ancho disponible. */
+table, .buttons {
+    margin: 0px auto;
+    width: 50%;
+}
+
+/* Une los bordes de las celdas que se tocan. */
+table {
+    border-collapse: collapse;
+}
+
+td, th {
+    border: 1px solid black;
+    padding: 1rem;
+}
+
+/* Cabecera verde con texto blanco. */
+thead {
+    background-color: rgb(64, 116, 40);
+    color: #FFF;
+}
+
+/* Colorea las filas impares según su posición actual en la tabla. */
+tbody tr:nth-child(odd) {
+    background-color: #AAA;
+}
